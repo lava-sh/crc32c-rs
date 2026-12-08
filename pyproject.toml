@@ -51,9 +51,9 @@ Issues = "https://github.com/lava-sh/crc32c-rs/issues"
 Changelog = "https://github.com/lava-sh/crc32c-rs/blob/main/CHANGELOG.md"
 
 [dependency-groups]
-typos = ["typos == 1.52.0"]
-zizmor = ["zizmor == 1.32.0"]
-rumdl = ["rumdl == 0.3.2"]
+typos = ["typos == 1.53.0"]
+zizmor = ["zizmor == 1.33.1"]
+rumdl = ["rumdl == 0.4.0"]
 maturin = [
     "maturin == 1.16.0 ; sys_platform != 'linux'",
     "maturin[patchelf] == 1.16.0 ; sys_platform == 'linux'",
@@ -61,17 +61,17 @@ maturin = [
 pytest = ["pytest == 9.2.0"]
 tests = [
     { include-group = "pytest" },
-    "pytest-check == 3.0.3",
+    "pytest-check == 3.2.0",
     "py-cpuinfo2 == 10.1.1",
 ]
 wasm-tests = [
-    "pytest-pyodide == 0.59.4",
-    "pytest-httpserver == 1.2.0",
+    "pytest-pyodide == 0.60.0",
+    "pytest-httpserver == 1.2.1",
     { include-group = "pytest" },
 ]
 ci = [
-    "ty == 0.0.97",
-    "ruff == 0.17.3",
+    "ty == 1.3.0",
+    "ruff == 0.17.6",
     { include-group = "tests" },
     { include-group = "pytest" },
     { include-group = "maturin" },
@@ -86,11 +86,11 @@ dev = [
 bench = [
     "crc32c == 2.9.post0",
     "fastcrc == 0.5.0",
-    "google-crc32c == 1.9.0",
-    "pyperf == 2.10.0",
+    "google-crc32c == 1.9.1",
+    "pyperf == 2.11.0",
     # table generator
     "orjson == 3.13.0",
-    "markdown-it-py == 4.2.0",
+    "markdown-it-py == 4.3.0",
     "py-cpuinfo2 == 10.1.1",
     "tabulate == 0.10.0",
 ]
