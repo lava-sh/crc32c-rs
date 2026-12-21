@@ -2,7 +2,7 @@
 name = "crc32c-benchmarks"
 version = "0.0.0"
 edition = "2024"
-license = "Unlicense"
+license = "CC0-1.0"
 publish = false
 
 [dev-dependencies]

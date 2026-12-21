@@ -2,7 +2,7 @@
 name = "crc32c-rs"
 version = "0.0.8"
 edition = "2024"
-license = "Unlicense"
+license = "CC0-1.0"
 repository = "https://github.com/lava-sh/crc32c-rs"
 publish = false
 
